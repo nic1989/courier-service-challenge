@@ -1,4 +1,9 @@
-# Courier service
+# Courier service Challenge
+
+A Node.js command-line program that calculates:
+- Package delivery cost with offers
+- Delivery time estimation with multiple vehicles & shipments
+- Step-by-step shipment logs
 
 ## Install latest node js
 
